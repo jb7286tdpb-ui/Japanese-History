@@ -80,3 +80,21 @@ details p { margin: .65rem 0 0; }
   .story-header { margin-top: 1.75rem; }
   .story-card img { max-height: 23rem; width: 100%; object-fit: contain; background: #524e4a; }
 }
+
+.timeline-entry { margin: 0 0 2rem; }
+.timeline-entry h2, .timeline-sources h2 { font-size: 1.75rem; }
+.timeline-entry p { margin: .45rem 0; }
+.timeline-entry a { font-weight: 650; }
+.timeline-note { max-width: 62ch; color: var(--muted); }
+.timeline-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.timeline-list li { padding: clamp(1rem, 3vw, 1.5rem); border-top: 1px solid var(--rule); background: #f2ece1; }
+.timeline-list h2 { font-size: clamp(1.45rem, 3vw, 1.85rem); }
+.timeline-list li > :last-child { margin-bottom: 0; }
+.timeline-sources ul { margin-bottom: 0; }
