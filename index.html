@@ -2,18 +2,31 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Simple Japanese History</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Simple Japanese History</h1>
-
-  <p>
-    Welcome. This website explains Japanese history
-    in a simple way for beginners.
-  </p>
-
-  <p>
-    Created by a high school student in Japan.
-  </p>
+  <div class="shell">
+    <header class="masthead">
+      <h1>Simple Japanese History</h1>
+      <p>Welcome. This website explains Japanese history in a simple way for beginners.</p>
+    </header>
+    <main aria-label="History stories">
+      <article>
+        <a class="story-card" href="stories/jomon-pottery.html" aria-labelledby="jomon-title">
+          <img src="assets/jomon-deep-pot.webp" width="900" height="896" alt="">
+          <div class="card-copy">
+            <p class="period">Jōmon period <span lang="ja">縄文</span></p>
+            <h2 id="jomon-title">A cord mark in clay</h2>
+            <p>How did a piece of string give a whole period of Japanese history its name?</p>
+            <span class="read-link">Read the story <span aria-hidden="true">→</span></span>
+            <time datetime="2026-12-05">5 December 2026</time>
+          </div>
+        </a>
+      </article>
+    </main>
+    <footer>Created by a high school student in Japan.</footer>
+  </div>
 </body>
 </html>
