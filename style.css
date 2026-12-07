@@ -129,7 +129,29 @@ details p { margin: .65rem 0 0; }
 .guide-object figcaption p { margin: .2rem 0; }
 .guide-object small { font-size: .8rem; }
 .timeline-object { float: right; margin: 0 0 .75rem 1rem; width: 27%; height: 5.5rem; object-fit: contain; background: #e9e3d8; }
+.travel-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  background: #f2ece1;
+  margin-bottom: 2rem;
+}
+.travel-feature > div { padding: clamp(1.25rem, 4vw, 2.5rem); }
+.travel-feature > div > :last-child { margin-bottom: 0; }
+.travel-cover img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.travel-feature figcaption { padding: 0 1rem .6rem; }
+.travel-stops {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1.5rem;
+  margin: 0 0 2rem;
+}
+.travel-stop { min-width: 0; padding: 1rem; background: #f2ece1; }
+.travel-stop figure { margin-bottom: 1.25rem; }
+.travel-stop img { width: 100%; height: auto; }
+.travel-stop figcaption { overflow-wrap: anywhere; }
 @media (max-width: 42rem) {
+  .travel-feature { grid-template-columns: minmax(0, 1fr); }
   .guide-opening { grid-template-columns: minmax(0, 1fr); margin: 1.5rem 0; }
   .guide-opening h1 { font-size: clamp(2.3rem, 8vw, 3rem); }
   .guide-grid { gap: 1.4rem 1rem; }
