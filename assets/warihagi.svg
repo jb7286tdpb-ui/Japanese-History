@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 384" role="img" aria-labelledby="title desc">
+  <title id="title">Inside a split-and-join carving</title>
+  <desc id="desc">Three simplified cross sections show a solid piece of wood split into halves, a hollow cut into each half, and the halves fitted back together with a space inside.</desc>
+  <rect width="420" height="384" rx="12" fill="#faf5eb"/>
+  <g fill="#ca966a" stroke="#624937" stroke-width="3">
+    <path d="M81 22a44 44 0 0 0 0 88z M99 22a44 44 0 0 1 0 88z"/>
+    <path d="M81 148a44 44 0 0 0 0 88v-17a27 27 0 0 1 0-54z M99 148a44 44 0 0 1 0 88v-17a27 27 0 0 0 0-54z"/>
+    <circle cx="90" cy="317" r="44"/><circle cx="90" cy="317" r="27" fill="#faf5eb"/>
+    <path d="M90 273v17m0 54v17"/>
+  </g>
+  <g fill="#302a24" font-family="system-ui,sans-serif" font-size="26">
+    <text x="166" y="74">Split the wood</text><text x="166" y="200">Hollow each half</text><text x="166" y="325">Join the halves</text>
+  </g>
+</svg>
